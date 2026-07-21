@@ -1,0 +1,1 @@
+"""SEO Agent Pro application package."""

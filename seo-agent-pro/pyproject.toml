@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seo-agent-pro"
+version = "0.1.0"
+description = "A modular, open-source SEO auditing application."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.12,<5.0",
+    "requests>=2.32,<3.0",
+]
+
+[project.scripts]
+seo-agent-crawl = "seo_agent_pro.modules.crawler.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
